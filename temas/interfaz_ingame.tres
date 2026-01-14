@@ -1,0 +1,6 @@
+[gd_resource type="Theme" format=3 uid="uid://kq5ef8brjtnk"]
+
+[resource]
+Label/colors/font_shadow_color = Color(0.007843138, 0.22745098, 0.30588236, 0.8901961)
+Label/constants/shadow_offset_x = 1
+Label/constants/shadow_offset_y = 1

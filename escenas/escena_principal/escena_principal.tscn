@@ -1,0 +1,32 @@
+[gd_scene load_steps=7 format=3 uid="uid://bfandjj0c3hcp"]
+
+[ext_resource type="Script" uid="uid://blq7h2qi004p2" path="res://escenas/escena_principal/escena_principal.gd" id="1_pdctq"]
+[ext_resource type="PackedScene" uid="uid://dmwt2swy0rhqj" path="res://escenas/nivel_1/nivel_1.tscn" id="2_snxy5"]
+[ext_resource type="PackedScene" uid="uid://co7i4637qek74" path="res://escenas/nivel_2/nivel_2.tscn" id="3_yoxmf"]
+[ext_resource type="PackedScene" uid="uid://c2kcnmhdhajnf" path="res://escenas/escena_final/escena_final.tscn" id="4_sbgap"]
+[ext_resource type="AudioStream" uid="uid://csyoql15iygaw" path="res://musica/musica.wav" id="5_rrast"]
+[ext_resource type="PackedScene" uid="uid://qq0no5jboe0h" path="res://escenas/contador_muertes/contador_muertes.tscn" id="6_y7kll"]
+
+[node name="EscenaPrincipal" type="Node2D"]
+script = ExtResource("1_pdctq")
+niveles = Array[PackedScene]([ExtResource("2_snxy5"), ExtResource("3_yoxmf"), ExtResource("4_sbgap")])
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(2.25, 2.25)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("5_rrast")
+autoplay = true
+bus = &"Musica"
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ContadorMuertes" parent="CanvasLayer" instance=ExtResource("6_y7kll")]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.0
+offset_top = 19.03
+offset_right = 0.0
+offset_bottom = 19.03
+grow_vertical = 1

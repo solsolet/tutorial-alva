@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://du00buxfj2u70"]
+
+[ext_resource type="Script" uid="uid://bby2img3imsja" path="res://escenas/contenedor_monedas/contenedor_monedas.gd" id="1_0ge7w"]
+
+[node name="ContenedorMonedas" type="Node"]
+script = ExtResource("1_0ge7w")

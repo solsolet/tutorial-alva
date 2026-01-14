@@ -1,0 +1,6 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://8nw5fjc4ou7p"]
+
+[ext_resource type="Shader" uid="uid://qm5y7pj27uy5" path="res://shaders/shader_rojo.tres" id="1_71tfo"]
+
+[resource]
+shader = ExtResource("1_71tfo")
